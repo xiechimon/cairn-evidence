@@ -1,0 +1,31 @@
+   Installed nsh-extra v0.10.0
+✓ Built the Rust crates cairn-native, nsh-extra (12.3s)
+warn cairn/native exports items without a doc comment, which TSX sees in its declarations: Graphics, Graphics.hasCard, LocalHost, LocalHost.available, LocalHost.start, LocalHost.detach, LocalHost.stop, Microphone, Microphone.present, Microphone.allowed, Microphone.listen, Microphone.level, Microphone.take, Microphone.keep, Microphone.mute, Microphone.rest, SystemVoice, SystemVoice.voices, SystemVoice.record
+✓ Built the development host for macOS (12.2s)
+warn a signal was written in an effect: it makes the graph run again from inside a run. For a value that follows another use `computed` or `linked_signal` (TS: `linkedSignal`); for a reaction to an event write it in the listener (reported in debug builds only)
+warn a signal was written in an effect: it makes the graph run again from inside a run. For a value that follows another use `computed` or `linked_signal` (TS: `linkedSignal`); for a reaction to an event write it in the listener (reported in debug builds only)
+warn a signal was written in an effect: it makes the graph run again from inside a run. For a value that follows another use `computed` or `linked_signal` (TS: `linkedSignal`); for a reaction to an event write it in the listener (reported in debug builds only)
+warn a signal was written in an effect: it makes the graph run again from inside a run. For a value that follows another use `computed` or `linked_signal` (TS: `linkedSignal`); for a reaction to an event write it in the listener (reported in debug builds only)
+warn a signal was written in a component body: it makes the graph run again from inside a run. For a value that follows another use `computed` or `linked_signal` (TS: `linkedSignal`); for a reaction to an event write it in the listener (reported in debug builds only)
+warn a signal was written in a component body: it makes the graph run again from inside a run. For a value that follows another use `computed` or `linked_signal` (TS: `linkedSignal`); for a reaction to an event write it in the listener (reported in debug builds only)
+warn a signal was written in a component body: it makes the graph run again from inside a run. For a value that follows another use `computed` or `linked_signal` (TS: `linkedSignal`); for a reaction to an event write it in the listener (reported in debug builds only)
+SHOT_OK 00-main-window (main) 96088
+SHOT_OK 00b-reference-create-project-formsheet (create-project-sheet) 33177
+MARK account-menu-open 1798456169.155
+SHOT_OK 01b-main-while-menu-open (main) 98910
+MARK sheet-idle 1798456171.955
+SHOT_OK 02-sheet-empty-idle (feedback-sheet) 40655
+SHOT_OK 03-sheet-typed (feedback-sheet) 44710
+MARK sheet-sending 1798456175.941
+SHOT_OK 04-sheet-sending-spinner (feedback-sheet) 43011
+SAFE_PRESS_SKIPPED feedback-sheet-confirm Error: `feedback-sheet-confirm` is disabled; on screen: ["Coordinator", "项目", "暂无项目", "R", "runner", "你好，今天想推进什么？", "梳理今
+MARK sheet-sent 1798456179.155
+SHOT_OK 05-sheet-sent-settled (feedback-sheet) 22920
+OPENED_URLS ["https://github.com/cairn-workspace/cairn/issues/4321"]
+MARK sheet-error 1798456186.051
+SHOT_OK 06-sheet-inline-error-retry (feedback-sheet) 46047
+MARK sheet-retry-sent 1798456190.759
+SHOT_OK 07-sheet-retry-sent-settled (feedback-sheet) 22920
+OPENED_URLS_RETRY ["https://github.com/cairn-workspace/cairn/issues/4321","https://github.com/cairn-workspace/cairn/issues/4322"]
+✓ FeedbackLiveMac.test.tsx › live Layer 3: avatar Feedback -> real server SQLite outbox -> relay -> sent link and InlineError retry (36.3s)
+✓ 1 test: 1 passed, 0 failed (48.9s)

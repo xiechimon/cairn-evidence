@@ -1,0 +1,40 @@
+{
+  "ok": true,
+  "assertions": {
+    "slowRowSent": true,
+    "slowAttempts1": true,
+    "slowRelayPostOnceDespiteDoublePress": true,
+    "flakyRowEventuallySentAfterRetry": true,
+    "flakyAttempts2": true,
+    "flakyRetryReusedSameReportId": true,
+    "includeLogsAttached": true,
+    "noBearerSecretLeakedToRelay": true,
+    "noEnvSecretLeakedToRelay": true,
+    "fingerprintsComputed": true
+  },
+  "slowRow": {
+    "reportId": "b64d603d-4d64-4e15-913a-ab711138892e",
+    "fingerprint": "fp_2608fda5eba0ad13",
+    "status": "sent",
+    "issueUrl": "https://github.com/cairn-workspace/cairn/issues/4321",
+    "issueNumber": 4321,
+    "attempts": 1,
+    "lastError": null
+  },
+  "flakyRow": {
+    "reportId": "714395e8-ad50-4018-9f1f-1e3cd78b6854",
+    "fingerprint": "fp_a0cc16831297ac53",
+    "status": "sent",
+    "issueUrl": "https://github.com/cairn-workspace/cairn/issues/4322",
+    "issueNumber": 4322,
+    "attempts": 2,
+    "lastError": null
+  },
+  "slowPostCount": 1,
+  "flakyPostCount": 2,
+  "stateChecks": {
+    "secretBearerLeaked": false,
+    "secretEnvLeaked": false,
+    "logsCollected": true
+  }
+}

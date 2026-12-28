@@ -1,0 +1,44 @@
+   Installed nsh-extra v0.10.0
+✓ Built the Rust crates cairn-native, nsh-extra (11.5s)
+warn cairn/native exports items without a doc comment, which TSX sees in its declarations: Graphics, Graphics.hasCard, LocalHost, LocalHost.available, LocalHost.start, LocalHost.detach, LocalHost.stop, Microphone, Microphone.present, Microphone.allowed, Microphone.listen, Microphone.level, Microphone.take, Microphone.keep, Microphone.mute, Microphone.rest, SystemVoice, SystemVoice.voices, SystemVoice.record
+✓ Built the development host for macOS (9.5s)
+warn a signal was written in an effect: it makes the graph run again from inside a run. For a value that follows another use `computed` or `linked_signal` (TS: `linkedSignal`); for a reaction to an event write it in the listener (reported in debug builds only)
+warn a signal was written in an effect: it makes the graph run again from inside a run. For a value that follows another use `computed` or `linked_signal` (TS: `linkedSignal`); for a reaction to an event write it in the listener (reported in debug builds only)
+warn a signal was written in an effect: it makes the graph run again from inside a run. For a value that follows another use `computed` or `linked_signal` (TS: `linkedSignal`); for a reaction to an event write it in the listener (reported in debug builds only)
+warn a signal was written in a component body: it makes the graph run again from inside a run. For a value that follows another use `computed` or `linked_signal` (TS: `linkedSignal`); for a reaction to an event write it in the listener (reported in debug builds only)
+warn a signal was written in a component body: it makes the graph run again from inside a run. For a value that follows another use `computed` or `linked_signal` (TS: `linkedSignal`); for a reaction to an event write it in the listener (reported in debug builds only)
+warn a signal was written in a component body: it makes the graph run again from inside a run. For a value that follows another use `computed` or `linked_signal` (TS: `linkedSignal`); for a reaction to an event write it in the listener (reported in debug builds only)
+MARK dialog-boot 1798462093.786
+LIVE_SHOT_OK d00-main-coordinator 114901
+MEASURED_MAIN_EXPANDED idleH=104 expandedH=148
+MARK main-quote-expanded 1798462097.918
+LIVE_SHOT_OK d01-main-quote-expanded 139175
+warn a signal was written in an effect: it makes the graph run again from inside a run. For a value that follows another use `computed` or `linked_signal` (TS: `linkedSignal`); for a reaction to an event write it in the listener (reported in debug builds only)
+MEASURED_MAIN_AFTER_SEND idleH=104 afterH=38 posts=1
+MARK main-reset-inflight 1798462099.826
+LIVE_SHOT_OK d02-main-reset-inflight 154808
+MEASURED_WORKER_IDLE taskIdleH=68
+MARK worker-dialog-unified 1798462103.736
+LIVE_SHOT_OK d03-worker-dialog-unified 156383
+MEASURED_WORKER_EXPANDED taskExpH=222
+MARK worker-composer-expanded 1798462113.478
+LIVE_SHOT_OK d04-worker-composer-expanded 206193
+MEASURED_WORKER_AFTER_SEND taskAfterH=68 deltaVsIdle=0 posts=1
+MARK worker-reset-inflight 1798462114.645
+LIVE_SHOT_OK d05-worker-reset-inflight 203202
+MARK side-chat-asking 1798462119.331
+MEASURED_SIDE_BUSY sideIdleH=68 sideBusyH=68 btwPosts=1
+LIVE_SHOT_OK d06-side-chat-sending 143400
+MARK side-chat-answered 1798462123.043
+LIVE_SHOT_OK d07-side-chat-answered 155630
+warn a signal was written in an effect: it makes the graph run again from inside a run. For a value that follows another use `computed` or `linked_signal` (TS: `linkedSignal`); for a reaction to an event write it in the listener (reported in debug builds only)
+warn a signal was written in an effect: it makes the graph run again from inside a run. For a value that follows another use `computed` or `linked_signal` (TS: `linkedSignal`); for a reaction to an event write it in the listener (reported in debug builds only)
+warn a signal was written in an effect: it makes the graph run again from inside a run. For a value that follows another use `computed` or `linked_signal` (TS: `linkedSignal`); for a reaction to an event write it in the listener (reported in debug builds only)
+warn a signal was written in a component body: it makes the graph run again from inside a run. For a value that follows another use `computed` or `linked_signal` (TS: `linkedSignal`); for a reaction to an event write it in the listener (reported in debug builds only)
+warn a signal was written in a component body: it makes the graph run again from inside a run. For a value that follows another use `computed` or `linked_signal` (TS: `linkedSignal`); for a reaction to an event write it in the listener (reported in debug builds only)
+warn a signal was written in a component body: it makes the graph run again from inside a run. For a value that follows another use `computed` or `linked_signal` (TS: `linkedSignal`); for a reaction to an event write it in the listener (reported in debug builds only)
+MEASURED_PRELOG taskBeforeLogShown=true composerBarShown=true
+MARK prelog-before-log 1798462129.704
+LIVE_SHOT_OK d08-prelog-before-log 95481
+✓ DialogLiveMac.test.tsx › Layer 3 live macOS: unified main/worker/side-chat dialogs, immediate height reset and pre-log card (58.2s)
+✓ 1 test: 1 passed, 0 failed (1m 8s)
